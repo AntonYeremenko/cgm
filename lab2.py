@@ -9,8 +9,6 @@ for el in vals:
         x.append(spl[0])
         y.append(spl[1])
 
-f = plt.figure()
-f.set_figwidth(960)
-f.set_figheight(540)
+plt.figure(figsize=(96,54))
 plt.plot(x,y)
-plt.show()
+plt.savefig('out.png')
